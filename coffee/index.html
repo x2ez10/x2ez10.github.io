@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,follow"><title>ZERNO — кав'ярня та обсмажка</title>
+<meta name="description" content="ZERNO — спешелті-кав'ярня з власною обсмажкою. Еспресо, фільтр, свіжа випічка.">
+<meta name="theme-color" content="#f3ece2">
+<link rel="preload" as="image" type="image/webp" href="img/hero-1400.webp" imagesrcset="img/hero-800.webp 800w,img/hero-1400.webp 1400w,img/hero-2000.webp 2000w" imagesizes="100vw" fetchpriority="high">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+<div class="loader" id="loader" aria-hidden="true">
+<div class="loader__cup">
+<svg viewBox="0 0 120 120">
+<path class="steam s1" d="M48 40 C40 30 56 24 48 12"/>
+<path class="steam s2" d="M60 40 C52 30 68 24 60 12"/>
+<path class="steam s3" d="M72 40 C64 30 80 24 72 12"/>
+<path class="cup" d="M28 50 H92 V70 C92 88 78 100 60 100 C42 100 28 88 28 70 Z"/>
+<path class="cup" d="M92 58 H100 C108 58 108 76 100 76 H91"/>
+<rect class="fill" id="loaderFill" x="29" y="51" width="62" height="48" clip-path="url(#cupClip)"/>
+<clipPath id="cupClip"><path d="M29 51 H91 V70 C91 87 78 99 60 99 C42 99 29 87 29 70 Z"/></clipPath>
+</svg>
+</div>
+<div class="loader__count"><span id="loaderCount">0</span>%</div>
+</div>
+<header class="header" id="header">
+<a href="#top" class="logo" aria-label="ZERNO">
+<svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="9" ry="13" transform="rotate(30 16 16)" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 25 C17 19 15 13 21 7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+<span>ZERNO</span>
+</a>
+<nav class="nav" id="nav">
+<a href="#story" data-i18n="nav.story">Історія</a>
+<a href="#process" data-i18n="nav.process">Обсмажка</a>
+<a href="#menu" data-i18n="nav.menu">Меню</a>
+<a href="#gallery" data-i18n="nav.gallery">Атмосфера</a>
+<a href="#visit" data-i18n="nav.visit">Контакти</a>
+</nav>
+<div class="header__right">
+<div class="lang" id="lang">
+<button class="lang__btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+<span id="langCur">UA</span>
+<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+</button>
+<ul class="lang__list" role="listbox">
+<li><button data-lang="uk">UA <small>Українська</small></button></li>
+<li><button data-lang="ru">RU <small>Русский</small></button></li>
+<li><button data-lang="en">EN <small>English</small></button></li>
+</ul>
+</div>
+<a href="#visit" class="btn btn--dark btn--sm"><span data-i18n="nav.cta">Завітати</span></a>
+<button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+</div>
+</header>
+<main id="top">
+<section class="hero" id="hero">
+<div class="hero__pin">
+<div class="beans" aria-hidden="true">
+<i class="bean"></i>
+<i class="bean"></i>
+<i class="bean"></i>
+<i class="bean"></i>
+<i class="bean"></i>
+<i class="bean"></i>
+</div>
+<h1 class="hero__title" aria-label="ZERNO">
+<span class="hero__half hero__half--l"><b>Z</b><b>E</b><b>R</b></span>
+<span class="hero__gap"></span>
+<span class="hero__half hero__half--r"><b>N</b><b>O</b></span>
+</h1>
+<div class="arch" id="arch">
+<img class="arch__img" alt="" decoding="async" fetchpriority="high"
+src="img/hero-1400.webp" srcset="img/hero-800.webp 800w,img/hero-1400.webp 1400w,img/hero-2000.webp 2000w"
+sizes="100vw">
+<div class="arch__shade"></div>
+<div class="arch__text">
+<p class="eyebrow eyebrow--light" data-i18n="hero.eyebrow">Спешелті-кава · власна обсмажка</p>
+<h2 class="arch__title" data-i18n="hero.big">Кава, яку ми обсмажуємо самі</h2>
+</div>
+</div>
+<p class="hero__lead" data-i18n="hero.lead">Маленька кав'ярня з великою любов'ю до зерна. Обсмажуємо щотижня, варимо щодня.</p>
+<div class="hero__info">
+<span data-i18n="hero.open">Щодня 08:00 — 21:00</span>
+<span data-i18n="hero.addr">вул. Ярославів Вал, 14</span>
+</div>
+<div class="scroll-hint"><i></i><span data-i18n="hero.scroll">Гортайте</span></div>
+</div>
+</section>
+<div class="marquee" aria-hidden="true">
+<div class="marquee__track">
+<span data-i18n="mq.1">Свіжа обсмажка щотижня</span><i>✦</i>
+<span data-i18n="mq.2">Зерно з Ефіопії, Колумбії, Кенії</span><i>✦</i>
+<span data-i18n="mq.3">Випічка зранку</span><i>✦</i>
+<span data-i18n="mq.4">Альтернативне молоко без доплати</span><i>✦</i>
+<span data-i18n="mq.1">Свіжа обсмажка щотижня</span><i>✦</i>
+<span data-i18n="mq.2">Зерно з Ефіопії, Колумбії, Кенії</span><i>✦</i>
+<span data-i18n="mq.3">Випічка зранку</span><i>✦</i>
+<span data-i18n="mq.4">Альтернативне молоко без доплати</span><i>✦</i>
+</div>
+</div>
+<section class="story" id="story">
+<div class="wrap story__grid">
+<div class="story__text">
+<p class="eyebrow" data-i18n="story.eyebrow">Наша історія</p>
+<h2 class="big reveal-words" data-i18n="story.title">Ми почали з одного ростера в гаражі та бажання пити каву, від якої хочеться усміхатися.</h2>
+<p class="story__p reveal-up" data-i18n="story.p">Сьогодні ZERNO — це кав'ярня, обсмажувальний цех і команда з дванадцяти людей. Ми знаємо фермерів на ім'я, тестуємо кожну партію та налаштовуємо помел кілька разів на день.</p>
+<div class="story__stats">
+<div><b data-count="7">0</b><span data-i18n="story.s1">років варимо</span></div>
+<div><b data-count="18">0</b><span data-i18n="story.s2">сортів на рік</span></div>
+<div><b data-count="420">0</b><span data-i18n="story.s3">чашок щодня</span></div>
+</div>
+</div>
+<div class="story__media">
+<figure class="pimg pimg--a"><img alt="" loading="lazy" decoding="async" src="img/1572982270699.webp" srcset="img/1572982270699-s.webp 500w,img/1572982270699.webp 900w" sizes="(max-width:860px) 80vw,28vw" width="900" height="600"></figure>
+<figure class="pimg pimg--b"><img alt="" loading="lazy" decoding="async" src="img/1532713107108.webp" srcset="img/1532713107108-s.webp 388w,img/1532713107108.webp 700w" sizes="(max-width:860px) 80vw,28vw" width="700" height="875"></figure>
+<div class="badge" aria-hidden="true">
+<svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs>
+<text><textPath href="#circ">ROASTED WITH LOVE · ZERNO · SINCE 2019 ·</textPath></text></svg>
+<i></i>
+</div>
+</div>
+</div>
+</section>
+<section class="process" id="process">
+<div class="process__pin">
+<div class="process__head wrap">
+<p class="eyebrow eyebrow--light" data-i18n="process.eyebrow">Від зерна до чашки</p>
+<div class="process__bar"><i id="processBar"></i></div>
+</div>
+<div class="process__track" id="processTrack">
+<div class="pintro">
+<h2 class="pintro__title" data-i18n="process.title">Чотири кроки, які ви відчуєте на смак</h2>
+</div>
+<article class="step">
+<div class="step__img"><img alt="" loading="lazy" decoding="async" src="img/1447933601403.webp" srcset="img/1447933601403-s.webp 500w,img/1447933601403.webp 900w" sizes="(max-width:860px) 80vw,28vw" width="900" height="686"></div>
+<span class="step__n">01</span>
+<h3 data-i18n="process.s1">Відбір зерна</h3>
+<p data-i18n="process.s1t">Купуємо напряму у ферм, обираємо лоти з оцінкою від 84 балів.</p>
+</article>
+<article class="step">
+<div class="step__img"><img alt="" loading="lazy" decoding="async" src="img/1607681034540.webp" srcset="img/1607681034540-s.webp 500w,img/1607681034540.webp 900w" sizes="(max-width:860px) 80vw,28vw" width="900" height="600"></div>
+<span class="step__n">02</span>
+<h3 data-i18n="process.s2">Обсмажка</h3>
+<p data-i18n="process.s2t">Невеликими партіями по 5 кг, щоб розкрити солодкість і кислинку кожного сорту.</p>
+</article>
+<article class="step">
+<div class="step__img"><img alt="" loading="lazy" decoding="async" src="img/1595928642581.webp" srcset="img/1595928642581-s.webp 500w,img/1595928642581.webp 900w" sizes="(max-width:860px) 80vw,28vw" width="900" height="611"></div>
+<span class="step__n">03</span>
+<h3 data-i18n="process.s3">Помел і екстракція</h3>
+<p data-i18n="process.s3t">Зважуємо кожну порцію та налаштовуємо помел під погоду й вологість.</p>
+</article>
+<article class="step">
+<div class="step__img"><img alt="" loading="lazy" decoding="async" src="img/1495862433577.webp" srcset="img/1495862433577-s.webp 500w,img/1495862433577.webp 900w" sizes="(max-width:860px) 80vw,28vw" width="900" height="1350"></div>
+<span class="step__n">04</span>
+<h3 data-i18n="process.s4">Ваша чашка</h3>
+<p data-i18n="process.s4t">Еспресо, фільтр, кемекс чи аеропрес — бариста підкаже, що спробувати сьогодні.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="menu" id="menu">
+<div class="wrap">
+<div class="menu__head">
+<div>
+<p class="eyebrow" data-i18n="menu.eyebrow">Меню</p>
+<h2 class="sec-title reveal-up" data-i18n="menu.title">Що сьогодні в чашці</h2>
+</div>
+<div class="tabs" role="tablist" id="tabs">
+<button class="tab is-active" data-tab="coffee" data-i18n="menu.t1">Кава</button>
+<button class="tab" data-tab="alt" data-i18n="menu.t2">Не кава</button>
+<button class="tab" data-tab="food" data-i18n="menu.t3">Випічка</button>
+<i class="tabs__pill" id="tabsPill"></i>
+</div>
+</div>
+<div class="mlist is-active" data-panel="coffee">
+<div class="mitem" data-img="1522992319-0365e5f11656"><h3>Espresso</h3><span class="mitem__d" data-i18n="m.espresso">Подвійний, насичений, з горіховим післясмаком</span><b>55 ₴</b></div>
+<div class="mitem" data-img="1593443320739-77f74939d0da"><h3>Cappuccino</h3><span class="mitem__d" data-i18n="m.cappuccino">Еспресо та шовкова молочна піна</span><b>75 ₴</b></div>
+<div class="mitem" data-img="1497636577773-f1231844b336"><h3>Flat White</h3><span class="mitem__d" data-i18n="m.flat">Більше кави, менше молока</span><b>80 ₴</b></div>
+<div class="mitem" data-img="1541167760496-1628856ab772"><h3>Latte</h3><span class="mitem__d" data-i18n="m.latte">Ніжне, з малюнком від баристи</span><b>80 ₴</b></div>
+<div class="mitem" data-img="1442512595331-e89e73853f31"><h3>Filter V60</h3><span class="mitem__d" data-i18n="m.filter">Сорт дня, ручне заварювання</span><b>90 ₴</b></div>
+<div class="mitem" data-img="1517701848373-805868efd0ac"><h3>Raf Lavender</h3><span class="mitem__d" data-i18n="m.raf">Вершки, ваніль і лаванда — фірмовий</span><b>95 ₴</b></div>
+</div>
+<div class="mlist" data-panel="alt">
+<div class="mitem" data-img="1529892485617-25f63cd7b1e9"><h3>Matcha Latte</h3><span class="mitem__d" data-i18n="m.matcha">Японська матча церемоніального класу</span><b>95 ₴</b></div>
+<div class="mitem" data-img="1579265898841-79c7890d69cf"><h3>Cacao</h3><span class="mitem__d" data-i18n="m.cacao">Бельгійський шоколад та кориця</span><b>80 ₴</b></div>
+<div class="mitem" data-img="1563311977-d285756282dc"><h3>Chai Latte</h3><span class="mitem__d" data-i18n="m.chai">Прянощі, чорний чай і молоко</span><b>85 ₴</b></div>
+<div class="mitem" data-img="1495862433577-132cf20d7902"><h3>Tea</h3><span class="mitem__d" data-i18n="m.tea">Листовий чай у чайнику на двох</span><b>70 ₴</b></div>
+</div>
+<div class="mlist" data-panel="food">
+<div class="mitem" data-img="1555507036-ab1f4038808a"><h3>Croissant</h3><span class="mitem__d" data-i18n="m.croissant">Вершкове масло, 27 шарів</span><b>65 ₴</b></div>
+<div class="mitem" data-img="1530610476181-d83430b64dcd"><h3>Pain au Chocolat</h3><span class="mitem__d" data-i18n="m.pain">Листкове тісто з темним шоколадом</span><b>70 ₴</b></div>
+<div class="mitem" data-img="1565252556328-92ee4a9a0983"><h3>Almond Croissant</h3><span class="mitem__d" data-i18n="m.almond">З мигдальним кремом і пелюстками</span><b>85 ₴</b></div>
+<div class="mitem" data-img="1515823662972-da6a2e4d3002"><h3>Cheesecake</h3><span class="mitem__d" data-i18n="m.cheese">Ніжний, з ягідним соусом</span><b>110 ₴</b></div>
+</div>
+</div>
+<div class="cursor-img" id="cursorImg" aria-hidden="true"><img alt=""></div>
+</section>
+<section class="sign">
+<div class="wrap">
+<p class="eyebrow" data-i18n="sign.eyebrow">Фірмові напої</p>
+<h2 class="sec-title reveal-up" data-i18n="sign.title">Те, за чим повертаються</h2>
+<div class="cards">
+<article class="card">
+<div class="card__img"><img alt="" loading="lazy" decoding="async" src="img/1593443320739.webp" srcset="img/1593443320739-s.webp 444w,img/1593443320739.webp 800w" sizes="(max-width:860px) 80vw,28vw" width="800" height="1066"></div>
+<div class="card__body"><h3>Honey Cappuccino</h3><p data-i18n="sign.c1">З карпатським медом і щіпкою солі</p><b>95 ₴</b></div>
+</article>
+<article class="card">
+<div class="card__img"><img alt="" loading="lazy" decoding="async" src="img/1522992319.webp" srcset="img/1522992319-s.webp 444w,img/1522992319.webp 800w" sizes="(max-width:860px) 80vw,28vw" width="800" height="1200"></div>
+<div class="card__body"><h3>Espresso Tonic</h3><p data-i18n="sign.c2">Еспресо, тонік і цедра апельсина</p><b>100 ₴</b></div>
+</article>
+<article class="card">
+<div class="card__img"><img alt="" loading="lazy" decoding="async" src="img/1442512595331.webp" srcset="img/1442512595331-s.webp 444w,img/1442512595331.webp 800w" sizes="(max-width:860px) 80vw,28vw" width="800" height="533"></div>
+<div class="card__body"><h3>Ethiopia Yirgacheffe</h3><p data-i18n="sign.c3">Фільтр з нотами жасмину та бергамоту</p><b>110 ₴</b></div>
+</article>
+</div>
+</div>
+</section>
+<section class="gallery" id="gallery">
+<div class="gallery__head wrap">
+<p class="eyebrow" data-i18n="gallery.eyebrow">Атмосфера</p>
+<h2 class="sec-title reveal-up" data-i18n="gallery.title">Місце, де час сповільнюється</h2>
+</div>
+<div class="grow grow--a">
+<img alt="" loading="lazy" decoding="async" src="img/1529892485617g.webp" srcset="img/1529892485617g-s.webp 388w,img/1529892485617g.webp 700w" sizes="(max-width:860px) 80vw,28vw" width="700" height="500">
+<img alt="" loading="lazy" decoding="async" src="img/1453614512568g.webp" srcset="img/1453614512568g-s.webp 388w,img/1453614512568g.webp 700w" sizes="(max-width:860px) 80vw,28vw" width="700" height="500">
+<img alt="" loading="lazy" decoding="async" src="img/1507915135761g.webp" srcset="img/1507915135761g-s.webp 388w,img/1507915135761g.webp 700w" sizes="(max-width:860px) 80vw,28vw" width="700" height="500">
+<img alt="" loading="lazy" decoding="async" src="img/1565650839149g.webp" srcset="img/1565650839149g-s.webp 388w,img/1565650839149g.webp 700w" sizes="(max-width:860px) 80vw,28vw" width="700" height="500">
+<img alt="" loading="lazy" decoding="async" src="img/1553292218g.webp" srcset="img/1553292218g-s.webp 388w,img/1553292218g.webp 700w" sizes="(max-width:860px) 80vw,28vw" width="700" height="500">
+</div>
+<div class="grow grow--b">
+<img alt="" loading="lazy" decoding="async" src="img/1572231086568g.webp" srcset="img/1572231086568g-s.webp 388w,img/1572231086568g.webp 700w" sizes="(max-width:860px) 80vw,28vw" width="700" height="500">
+<img alt="" loading="lazy" decoding="async" src="img/1507914464562g.webp" srcset="img/1507914464562g-s.webp 388w,img/1507914464562g.webp 700w" sizes="(max-width:860px) 80vw,28vw" width="700" height="500">
+<img alt="" loading="lazy" decoding="async" src="img/1515823662972g.webp" srcset="img/1515823662972g-s.webp 388w,img/1515823662972g.webp 700w" sizes="(max-width:860px) 80vw,28vw" width="700" height="500">
+<img alt="" loading="lazy" decoding="async" src="img/1561986810g.webp" srcset="img/1561986810g-s.webp 388w,img/1561986810g.webp 700w" sizes="(max-width:860px) 80vw,28vw" width="700" height="500">
+<img alt="" loading="lazy" decoding="async" src="img/1551887196g.webp" srcset="img/1551887196g-s.webp 388w,img/1551887196g.webp 700w" sizes="(max-width:860px) 80vw,28vw" width="700" height="500">
+</div>
+</section>
+<section class="reviews">
+<div class="wrap">
+<div class="quote" id="quotes">
+<blockquote class="is-active"><p data-i18n="r.1">«Найкращий флет вайт у місті. Приходжу щоранку вже другий рік».</p><cite>— Оксана</cite></blockquote>
+<blockquote><p data-i18n="r.2">«Бариста розповів про кожен сорт так, що я купив пачку додому».</p><cite>— Andrii</cite></blockquote>
+<blockquote><p data-i18n="r.3">«Затишно, тихо, ідеальний мигдальний круасан. Що ще треба?»</p><cite>— Марта</cite></blockquote>
+</div>
+<div class="quote__dots" id="quoteDots"><button class="is-active" aria-label="1"></button><button aria-label="2"></button><button aria-label="3"></button></div>
+</div>
+</section>
+<section class="visit" id="visit">
+<img class="visit__bg" alt="" loading="lazy" decoding="async" src="img/1554118811.webp" srcset="img/1554118811-s.webp 900w,img/1554118811.webp 1600w" sizes="100vw" width="1600" height="1097">
+<div class="visit__shade"></div>
+<div class="wrap visit__grid">
+<div>
+<p class="eyebrow eyebrow--light" data-i18n="visit.eyebrow">Завітайте до нас</p>
+<h2 class="visit__title reveal-up" data-i18n="visit.title">Чашка вже чекає на вас</h2>
+<a class="btn btn--light" href="https://www.google.com/maps/search/?api=1&query=%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D1%96%D0%B2+%D0%92%D0%B0%D0%BB+14+%D0%9A%D0%B8%D1%97%D0%B2" target="_blank" rel="noopener">
+<span data-i18n="visit.route">Прокласти маршрут</span>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+</a>
+</div>
+<div class="vcard">
+<div class="vcard__row"><span data-i18n="visit.addrL">Адреса</span><b data-i18n="visit.addr">Київ, вул. Ярославів Вал, 14</b></div>
+<div class="vcard__row"><span data-i18n="visit.hoursL">Години</span><b data-i18n="visit.hours">Пн–Пт 08:00–21:00<br>Сб–Нд 09:00–22:00</b></div>
+<div class="vcard__row"><span data-i18n="visit.phoneL">Телефон</span><b><a href="tel:+380000000000">+38 (000) 000-00-00</a></b></div>
+<div class="vcard__row"><span>Instagram</span><b><a href="#" rel="noopener">@zerno.coffee</a></b></div>
+<p class="vcard__now" id="openNow"></p>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="footer__big" aria-hidden="true">ZERNO</div>
+<div class="wrap footer__row">
+<span>© 2026 ZERNO coffee roasters</span>
+<span data-i18n="footer.tag">Зроблено з любов'ю до кави</span>
+<a href="#top" data-i18n="footer.top">Нагору ↑</a>
+</div>
+</footer>
+<script src="app.js" defer></script>
+<a class="byx" href="../">x2ez: концепт, кофейня вымышленная</a>
+</body>
+</html>
