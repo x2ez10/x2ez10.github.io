@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru" class="js">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-KitcIf8Xilzb++21XBqSA7H8yWW0czb8ER6aB1EbMoU='; style-src 'self'; img-src 'self' data:; manifest-src 'self'; media-src 'self'; font-src 'self'; connect-src 'self' https://x2ez.goatcounter.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,follow">
+<title>ZANOS — оверсайз-футболки и широкие штаны</title>
+<meta name="description" content="Оверсайз-футболки, широкие штаны и кеды. Выбери вещь, покрути её в 3D и собери свой цвет.">
+<meta name="theme-color" content="#e6e6e4">
+<meta property="og:title" content="ZANOS — оверсайз-одежда"><meta property="og:image" content="https://x2ez.fun/zanos/img/og.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="it-cyr.woff2" crossorigin>
+<link rel="stylesheet" href="style.css?5c09c753">
+<link rel="preload" as="image" href="img/hero.webp" type="image/webp" fetchpriority="high">
+<script src="app.js?5c09c753" defer></script>
+</head>
+<body>
+<a class="skip" href="#catalog" data-i18n="skip"></a>
+<header class="top" id="top">
+  <div class="tick" aria-hidden="true"><div class="tick-in" data-rep="tick"></div></div>
+  <div class="bar">
+    <a class="logo" href="#home" aria-label="ZANOS"><svg viewBox="0 0 709 100" aria-hidden="true"><use href="#lg"/></svg></a>
+    <nav class="nav" id="nav" data-i18n-aria="navLabel">
+      <a href="#home" data-i18n="navHome"></a><a href="#catalog" data-i18n="navCatalog"></a><a href="#studio" data-i18n="navStudio"></a><a href="#contact" data-i18n="navContact"></a>
+    </nav>
+    <div class="acts">
+      <div class="lang" role="group" data-i18n-aria="langLabel"><button data-l="uk" lang="uk">UA</button><button data-l="ru" lang="ru">RU</button><button data-l="en" lang="en">EN</button></div>
+      <button class="ic" id="findBtn" data-i18n-aria="search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+      <button class="ic" id="bagBtn" data-i18n-aria="bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 12.5H4zM8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg><b id="bagN" hidden>0</b></button>
+      <button class="ic burger" id="menuBtn" aria-expanded="false" aria-controls="nav" data-i18n-aria="menu"><svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+    </div>
+  </div>
+</header>
+<svg width="0" height="0" class="a0" aria-hidden="true"><symbol id="lg" viewBox="0 0 709 100"><path id="lgp" fill="currentColor" fill-rule="evenodd" d=""/></symbol></svg>
+
+<main>
+<section class="hero" id="home">
+  <h1 class="vh" data-i18n="h1"></h1>
+  <div class="warp" id="heroWarp" aria-hidden="true">
+    <svg class="rays" viewBox="0 0 100 100" preserveAspectRatio="none"><path d=""/></svg>
+    <span data-q="tl" data-i18n="w1"></span><span data-q="tr" data-i18n="w2"></span><span data-q="bl" data-i18n="w3"></span><span data-q="br" data-i18n="w4"></span>
+  </div>
+  <div class="fig" id="heroFig"><img src="img/hero.webp" width="1200" height="1400" alt="" data-i18n-alt="heroAlt"></div>
+  <div class="hero-cta"><a class="glass" href="#catalog" data-go="m" data-i18n="men"></a><a class="glass" href="#catalog" data-go="w" data-i18n="women"></a></div>
+  <p class="fine" data-i18n="fine"></p>
+</section>
+
+<section class="cat wrap" id="catalog">
+  <div class="cat-h">
+    <h2 data-i18n="catT"></h2>
+    <div class="flt" id="flt" role="group" data-i18n-aria="fltLabel"><button data-f="all" data-i18n="fAll"></button><button data-f="m" data-i18n="men"></button><button data-f="w" data-i18n="women"></button></div>
+    <button class="hide" id="hideSold" aria-pressed="false"><i></i><span data-i18n="hideSold"></span></button>
+  </div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+  <p class="none" id="none" hidden data-i18n="none"></p>
+  <button class="all" id="allBtn" data-i18n="viewAll"></button>
+</section>
+
+<section class="pair wrap" id="looks" data-pair="a"></section>
+
+<section class="studio" id="studio">
+  <div class="wrap st-g">
+    <div class="st-v" id="stView"><img src="img/studio.webp" alt="" data-i18n-alt="stAlt" loading="lazy" width="1000" height="1000"><span class="drag" data-i18n="drag"></span></div>
+    <div class="st-t">
+      <h2 data-i18n="stT"></h2><p data-i18n="stP"></p>
+      <fieldset><legend data-i18n="stColor"></legend><div class="sw" id="stColor"></div></fieldset>
+      <fieldset><legend data-i18n="stPrint"></legend><div class="pr" id="stPrint"></div></fieldset>
+      <fieldset><legend data-i18n="stSize"></legend><div class="sz" id="stSize"></div></fieldset>
+      <button class="btn" id="stAdd"><span data-i18n="stAdd"></span><b id="stPrice"></b></button>
+    </div>
+  </div>
+</section>
+
+<section class="rev" id="reviews">
+  <h2 data-i18n="revT"></h2>
+  <div class="rv" id="rv"><button class="dot" id="rvP" data-i18n-aria="prev">‹</button><div class="rv-v"><div class="rv-l" id="rvL"></div></div><button class="dot" id="rvN" data-i18n-aria="next">›</button></div>
+  <div class="rv-t" id="rvT" aria-live="polite"></div>
+  <p class="demo" data-i18n="revDemo"></p>
+</section>
+
+<section class="ban" id="banner">
+  <h2 class="vh" data-i18n="banT"></h2>
+  <div class="warp" id="banWarp" aria-hidden="true"><span data-q="tl" data-i18n="b1"></span><span data-q="tr" data-i18n="b2"></span><span data-q="bl" data-i18n="b3"></span><span data-q="br" data-i18n="b4"></span></div>
+  <div class="ban-p"><img loading="lazy" decoding="async" id="banImg" alt="" data-i18n-alt="banAlt"></div>
+  <div class="ban-3" id="banFig"><img src="img/helmet.webp" loading="lazy" width="900" height="900" alt="" data-i18n-alt="helmAlt"></div>
+</section>
+
+<section class="pair wrap" data-pair="b"></section>
+
+<section class="club" id="club">
+  <div class="card">
+    <h2>ZANOS CLUB</h2>
+    <div class="row"><span data-i18n="cl1"></span><i class="y"></i></div>
+    <div class="row"><span data-i18n="cl2"></span><i class="y"></i></div>
+    <p id="clTxt"></p>
+    <div class="prog"><i id="clBar"></i></div>
+    <small id="clSum"></small>
+  </div>
+</section>
+
+<section class="reel" aria-hidden="true"><div class="rl" id="rl1"></div><div class="rl r2" id="rl2"></div></section>
+
+<section class="con wrap" id="contact">
+  <div><h2 data-i18n="conT"></h2><p data-i18n="conP"></p><ul id="conList"></ul></div>
+  <form id="conForm" novalidate>
+    <label><span data-i18n="fName"></span><input name="name" autocomplete="name" maxlength="80" required></label>
+    <label><span data-i18n="fPhone"></span><input name="contact" autocomplete="off" maxlength="120" required></label>
+    <label><span data-i18n="fMsg"></span><textarea name="msg" rows="3" maxlength="1000"></textarea></label>
+    <button class="btn" type="submit" data-i18n="fSend"></button><p class="note" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap ft"><nav data-i18n-aria="footLabel"><a href="#catalog" data-i18n="navCatalog"></a><a href="#studio" data-i18n="navStudio"></a><a href="#reviews" data-i18n="revT"></a><a href="#contact" data-i18n="navContact"></a><button data-info="ship" data-i18n="ship"></button><button data-info="ret" data-i18n="ret"></button><button data-info="size" data-i18n="sizeT"></button></nav><small data-i18n="footNote"></small> <a class="byx" href="../"></a></div>
+  <svg class="big" viewBox="0 0 709 100" aria-hidden="true"><use href="#lg"/></svg>
+</footer>
+
+<dialog id="prod" class="dlg" aria-labelledby="pName"></dialog>
+<dialog id="bag" class="side" aria-labelledby="bagT"></dialog>
+<dialog id="find" class="dlg find" aria-labelledby="findT"></dialog>
+<dialog id="info" class="dlg info" aria-labelledby="infoT"></dialog>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>
